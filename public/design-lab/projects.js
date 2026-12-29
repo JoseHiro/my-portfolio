@@ -1,12 +1,112 @@
 window.IOS_PROJECTS = [
   {
+    "slug": "tiny-japan",
+    "name": "Tiny Japan",
+    "icon": "tiny-japan-icon.webp",
+    "cover": [
+      "tiny-japan-1-ja.webp",
+      "tiny-japan-1-en.webp"
+    ],
+    "status": [
+      "App Storeで公開中",
+      "On the App Store"
+    ],
+    "store": "https://apps.apple.com/app/id6838622324",
+    "film": [
+      "tiny-japan-film-ja",
+      "tiny-japan-film-en"
+    ],
+    "description": [
+      "日本の実在の街を、小さなジオラマで集めるアプリ。日本のいまの時間と天気に合わせて、街の景色が変わります。",
+      "Collect tiny dioramas of real places in Japan. Each one follows the local time and live weather."
+    ],
+    "features": [
+      [
+        "街のジオラマ集め",
+        "Collect dioramas"
+      ],
+      [
+        "日本の時間と天気",
+        "Japan time & weather"
+      ],
+      [
+        "ホーム画面ウィジェット",
+        "Home Screen widgets"
+      ]
+    ],
+    "screens": [
+      [
+        [
+          "tiny-japan-1-ja.webp",
+          "tiny-japan-1-en.webp"
+        ],
+        "集めた街",
+        "My cities"
+      ],
+      [
+        [
+          "tiny-japan-2-ja.webp",
+          "tiny-japan-2-en.webp"
+        ],
+        "街の詳細",
+        "City detail"
+      ],
+      [
+        [
+          "tiny-japan-3-ja.webp",
+          "tiny-japan-3-en.webp"
+        ],
+        "ウィジェット",
+        "Widgets"
+      ],
+      [
+        [
+          "tiny-japan-4-ja.webp",
+          "tiny-japan-4-en.webp"
+        ],
+        "シティカプセル",
+        "City Capsule"
+      ],
+      [
+        [
+          "tiny-japan-5-ja.webp",
+          "tiny-japan-5-en.webp"
+        ],
+        "新しい街",
+        "A new city"
+      ]
+    ],
+    "art": [
+      [
+        "tiny-japan-art-sapporo.webp",
+        "札幌",
+        "Sapporo"
+      ],
+      [
+        "tiny-japan-art-asakusa.webp",
+        "浅草",
+        "Asakusa"
+      ],
+      [
+        "tiny-japan-art-kyoto.webp",
+        "京都",
+        "Kyoto"
+      ],
+      [
+        "tiny-japan-art-kamakura.webp",
+        "鎌倉",
+        "Kamakura"
+      ]
+    ]
+  },
+  {
     "slug": "mi-ciudadita",
     "name": "Mi Ciudadita",
     "icon": "mi-ciudadita-icon.webp",
     "cover": "mi-ciudadita-1.webp",
     "status": [
-      "継続開発中",
-      "In active development"
+      "App Storeで公開中",
+      "On the App Store"
     ],
     "description": [
       "天気と時間に合わせて、ミニチュアの街が変わる天気アプリ。ホーム画面のウィジェットでも楽しめます。",
@@ -58,7 +158,8 @@ window.IOS_PROJECTS = [
         "Home Screen"
       ]
     ],
-    "art": []
+    "art": [],
+    "store": "https://apps.apple.com/app/id6790136549"
   },
   {
     "slug": "cuotify",
