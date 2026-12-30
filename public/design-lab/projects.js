@@ -174,8 +174,8 @@ window.IOS_PROJECTS = [
       "In active development"
     ],
     "description": [
-      "写真を1枚選ぶと、小さなジオラマになるアプリ。旅先やカフェ、なにげない一日を、並べて集められます。",
-      "Turn one photo into a tiny diorama. Collect your trips, favorite cafes and quiet afternoons, side by side."
+      "写真を1枚選ぶと、小さなジオラマになるアプリ。友達との記念写真も、バンドの練習も、家族の集まりも、並べて集められます。",
+      "Turn one photo into a tiny diorama. Collect trips with friends, band practice and family holidays, side by side."
     ],
     "features": [
       [
@@ -243,14 +243,14 @@ window.IOS_PROJECTS = [
     ],
     "art": [
       [
-        "diomi-art-camp.webp",
-        "湖畔のキャンプ",
-        "Lakeside campfire"
+        "diomi-art-band.webp",
+        "バンドの練習",
+        "Band practice"
       ],
       [
-        "diomi-art-cafe.webp",
-        "花のカフェ",
-        "Flower cafe"
+        "diomi-art-xmas.webp",
+        "家族のクリスマス",
+        "Family Christmas"
       ]
     ]
   },
