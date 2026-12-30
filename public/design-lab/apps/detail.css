@@ -6,3 +6,10 @@
 .store{display:inline-block;margin-top:28px;background:#292b27;color:#fff;border-radius:30px;font-size:12px;padding:14px 22px}.store[hidden]{display:none}
 .hero-art.has-film{background:none;padding:0;transform:none}.film{display:block;height:min(78vh,680px);max-width:100%;aspect-ratio:9/16;border-radius:26px;box-shadow:0 20px 45px #292b2725;background:#f3dcc4}
 .film{object-fit:cover}@media(max-width:700px){.film{height:auto;width:min(100%,340px)}}
+
+/* A landscape screen (4th value "wide" in projects.js) takes the full row on a phone. */
+@media(max-width:700px){.screen-card.wide{grid-column:1/-1}}
+
+/* iPhone and Mac side by side ("duo" in projects.js): one picture with its own frames and shadows. */
+.hero-art.has-duo{transform:none;padding:24px 12px}.hero-art img.duo{display:block;width:100%;height:auto}
+@media(max-width:700px){.hero-art.has-duo{min-height:0}}

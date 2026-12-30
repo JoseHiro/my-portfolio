@@ -255,6 +255,93 @@ window.IOS_PROJECTS = [
     ]
   },
   {
+    "slug": "fastprompt",
+    "name": "FastPrompt",
+    "icon": "fastprompt-icon.webp",
+    "platform": "iPhone & Mac",
+    "duo": true,
+    "cover": [
+      "fastprompt-duo-ja.webp",
+      "fastprompt-duo-en.webp"
+    ],
+    "status": [
+      "継続開発中",
+      "In active development"
+    ],
+    "description": [
+      "AIへの長い指示や、よく使う文章を、キーひとつで入力。iPhoneではキーボードから、MacではOption + Spaceで、いつものアプリの中ですぐ使えます。",
+      "Your AI prompts and everyday phrases, one key away. Use the keyboard on iPhone, or press Option + Space on Mac, inside the apps you already use."
+    ],
+    "features": [
+      [
+        "iPhoneとMac",
+        "iPhone & Mac"
+      ],
+      [
+        "オフラインで動く",
+        "Works offline"
+      ],
+      [
+        "フルアクセス不要",
+        "No full access"
+      ]
+    ],
+    "screens": [
+      [
+        [
+          "fastprompt-1-ja.webp",
+          "fastprompt-1-en.webp"
+        ],
+        "iPhone：キーひとつで入力",
+        "iPhone: one-tap prompts"
+      ],
+      [
+        [
+          "fastprompt-2-ja.webp",
+          "fastprompt-2-en.webp"
+        ],
+        "iPhone：口調を選ぶ",
+        "iPhone: choose the tone"
+      ],
+      [
+        [
+          "fastprompt-3-ja.webp",
+          "fastprompt-3-en.webp"
+        ],
+        "iPhone：マイキーボード",
+        "iPhone: My Keyboard"
+      ],
+      [
+        [
+          "fastprompt-4-ja.webp",
+          "fastprompt-4-en.webp"
+        ],
+        "Mac：Option + Spaceで呼び出す",
+        "Mac: Option + Space panel",
+        "wide"
+      ],
+      [
+        [
+          "fastprompt-5-ja.webp",
+          "fastprompt-5-en.webp"
+        ],
+        "Mac：キーを編集",
+        "Mac: edit your keys",
+        "wide"
+      ],
+      [
+        [
+          "fastprompt-6-ja.webp",
+          "fastprompt-6-en.webp"
+        ],
+        "Mac：ライブラリ",
+        "Mac: library",
+        "wide"
+      ]
+    ],
+    "art": []
+  },
+  {
     "slug": "cuotify",
     "frame": "simulator-crop",
     "name": "Cuotify",
