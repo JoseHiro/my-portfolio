@@ -20,7 +20,7 @@ calm.addEventListener('change',playFilms);document.querySelector('.motion-toggle
 
 function translate(){const en=isEn(),n=en?1:0;
 tiles.forEach(([a,p])=>{a.querySelector('span').textContent='iOS · '+p.status[n];if(p.cover)a.querySelector('img').src=asset(pick(p.cover,en))});
-panels.forEach(([el,p])=>{el.querySelector('.copy').textContent=p.description[n];if(p.film){const v=el.querySelector('video'),name=pick(p.film,en);v.poster=asset(name+'.webp');v.src=asset(name+'.mp4');playFilms()}else if(el.querySelector('.real-phone'))el.querySelector('.real-phone img').src=asset(pick(p.cover,en));el.querySelector('.details').textContent=en?'Explore the UI screens ↗':'UI画面を詳しく見る ↗';if(p.store)el.querySelector('.store').textContent=en?'View on the App Store ↗':'App Storeで見る ↗'});
+panels.forEach(([el,p])=>{el.querySelector('.copy').textContent=p.description[n];if(p.film){const v=el.querySelector('video'),name=pick(p.film,en);v.poster=asset(name+'.webp');v.src=asset(name+'.mp4');playFilms()}else if(el.querySelector('.real-phone'))el.querySelector('.real-phone img').src=asset(pick(p.cover,en));el.querySelectorAll('[data-screen]').forEach(i=>i.src=asset(`${i.dataset.screen}-${en?'en':'ja'}.webp`));el.querySelector('.details').textContent=en?'Explore the UI screens ↗':'UI画面を詳しく見る ↗';if(p.store)el.querySelector('.store').textContent=en?'View on the App Store ↗':'App Storeで見る ↗'});
 document.querySelector('.collection-note').textContent=en?'Open a project to explore its story, screenshots and artwork.':'各作品の詳細ページで、紹介・UI画面・アートワークを見られます。'}
 translate();window.addEventListener('portfolio-language',translate);
 })();
