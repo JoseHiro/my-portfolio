@@ -162,6 +162,99 @@ window.IOS_PROJECTS = [
     "store": "https://apps.apple.com/app/id6790136549"
   },
   {
+    "slug": "diomi",
+    "name": "Diomi",
+    "icon": "diomi-icon.webp",
+    "cover": [
+      "diomi-1-ja.webp",
+      "diomi-1-en.webp"
+    ],
+    "status": [
+      "継続開発中",
+      "In active development"
+    ],
+    "description": [
+      "写真を1枚選ぶと、小さなジオラマになるアプリ。旅先やカフェ、なにげない一日を、並べて集められます。",
+      "Turn one photo into a tiny diorama. Collect your trips, favorite cafes and quiet afternoons, side by side."
+    ],
+    "features": [
+      [
+        "写真1枚から作る",
+        "Made from one photo"
+      ],
+      [
+        "カレンダーと地図",
+        "Calendar & map"
+      ],
+      [
+        "9つの言語",
+        "9 languages"
+      ]
+    ],
+    "screens": [
+      [
+        [
+          "diomi-1-ja.webp",
+          "diomi-1-en.webp"
+        ],
+        "コレクション",
+        "Collection"
+      ],
+      [
+        [
+          "diomi-2-ja.webp",
+          "diomi-2-en.webp"
+        ],
+        "お気に入りの写真",
+        "A favorite photo"
+      ],
+      [
+        [
+          "diomi-3-ja.webp",
+          "diomi-3-en.webp"
+        ],
+        "小さな世界に",
+        "Now a tiny world"
+      ],
+      [
+        [
+          "diomi-4-ja.webp",
+          "diomi-4-en.webp"
+        ],
+        "ジオラマの詳細",
+        "Diorama detail"
+      ],
+      [
+        [
+          "diomi-5-ja.webp",
+          "diomi-5-en.webp"
+        ],
+        "カレンダー",
+        "Calendar"
+      ],
+      [
+        [
+          "diomi-6-ja.webp",
+          "diomi-6-en.webp"
+        ],
+        "地図",
+        "Map"
+      ]
+    ],
+    "art": [
+      [
+        "diomi-art-camp.webp",
+        "湖畔のキャンプ",
+        "Lakeside campfire"
+      ],
+      [
+        "diomi-art-cafe.webp",
+        "花のカフェ",
+        "Flower cafe"
+      ]
+    ]
+  },
+  {
     "slug": "cuotify",
     "frame": "simulator-crop",
     "name": "Cuotify",
